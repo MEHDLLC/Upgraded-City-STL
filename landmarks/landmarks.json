@@ -1,0 +1,283 @@
+[
+  {
+    "name": "Statue of Liberty",
+    "lat": 40.6892,
+    "lon": -74.0445,
+    "file": "statue_of_liberty.stl",
+    "height_m": 93,
+    "radius_m": 120,
+    "match_name": "Statue of Liberty",
+    "rotation_deg": 0,
+    "rotate_x_deg": 0
+  },
+  {
+    "name": "Space Needle",
+    "lat": 47.6205,
+    "lon": -122.3493,
+    "file": "space_needle.stl",
+    "height_m": 184,
+    "radius_m": 60,
+    "match_name": "Space Needle"
+  },
+  {
+    "name": "Salt Lake Temple",
+    "lat": 40.7707,
+    "lon": -111.8919,
+    "file": "salt_lake_temple.stl",
+    "height_m": 68,
+    "radius_m": 80,
+    "match_name": "Salt Lake Temple"
+  },
+  {
+    "name": "The Sphere",
+    "lat": 40.710497,
+    "lon": -74.013889,
+    "file": "the_sphere.stl",
+    "height_m": 8,
+    "radius_m": 40,
+    "match_name": "The Sphere",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Triumph of the Human Spirit",
+    "lat": 40.714438,
+    "lon": -74.002888,
+    "file": "triumph_of_the_human_spirit.stl",
+    "height_m": 15,
+    "radius_m": 40,
+    "match_name": "Triumph of the Human Spirit",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "America's Response Monument",
+    "lat": 40.710459,
+    "lon": -74.014053,
+    "file": "america_s_response_monument.stl",
+    "height_m": 5,
+    "radius_m": 40,
+    "match_name": "America's Response Monument",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Netherland Monument",
+    "lat": 40.704408,
+    "lon": -74.014598,
+    "file": "netherland_monument.stl",
+    "height_m": 21,
+    "radius_m": 40,
+    "match_name": "Netherland Monument",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Titanic Memorial Lighthouse",
+    "lat": 40.7074,
+    "lon": -74.003861,
+    "file": "titanic_memorial_lighthouse.stl",
+    "height_m": 18,
+    "radius_m": 40,
+    "match_name": "Titanic Memorial Lighthouse",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "New York Vietnam Veterans Memorial",
+    "lat": 40.702664,
+    "lon": -74.009805,
+    "file": "new_york_vietnam_veterans_memorial.stl",
+    "height_m": 5,
+    "radius_m": 40,
+    "match_name": "New York Vietnam Veterans Memorial",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "National September 11 Memorial & Museum",
+    "lat": 40.711569,
+    "lon": -74.013233,
+    "file": "national_september_11_memorial_museum.stl",
+    "height_m": 20,
+    "radius_m": 164,
+    "match_name": "National September 11 Memorial & Museum",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Wavertree",
+    "lat": 40.705256,
+    "lon": -74.003021,
+    "file": "wavertree.stl",
+    "height_m": 45,
+    "radius_m": 40,
+    "match_name": "Wavertree",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Ambrose",
+    "lat": 40.705313,
+    "lon": -74.002447,
+    "file": "ambrose.stl",
+    "height_m": 22,
+    "radius_m": 40,
+    "match_name": "Ambrose",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Giovanni Da Verrazzano",
+    "lat": 40.70438,
+    "lon": -74.016381,
+    "file": "giovanni_da_verrazzano.stl",
+    "height_m": 5,
+    "radius_m": 40,
+    "match_name": "Giovanni Da Verrazzano",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "New York City Police Memorial",
+    "lat": 40.711988,
+    "lon": -74.016725,
+    "file": "new_york_city_police_memorial.stl",
+    "height_m": 3,
+    "radius_m": 40,
+    "match_name": "New York City Police Memorial",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "George Washington",
+    "lat": 40.707106,
+    "lon": -74.010465,
+    "file": "george_washington.stl",
+    "height_m": 6,
+    "radius_m": 40,
+    "match_name": "George Washington",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Manhattan Bridge",
+    "lat": 40.707042,
+    "lon": -73.990505,
+    "file": "manhattan_bridge.stl",
+    "height_m": 41,
+    "radius_m": 232,
+    "match_name": "Manhattan Bridge",
+    "rotation_deg": -61,
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Brooklyn Bridge",
+    "lat": 40.705689,
+    "lon": -73.996355,
+    "file": "brooklyn_bridge.stl",
+    "height_m": 41,
+    "radius_m": 156,
+    "match_name": "Brooklyn Bridge",
+    "rotation_deg": -46,
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "East Coast Memorial",
+    "lat": 40.702072,
+    "lon": -74.016009,
+    "file": "east_coast_memorial.stl",
+    "height_m": 6,
+    "radius_m": 40,
+    "match_name": "East Coast Memorial",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Soldiers' Monument",
+    "lat": 40.708432,
+    "lon": -74.011448,
+    "file": "soldiers_monument.stl",
+    "height_m": 10,
+    "radius_m": 40,
+    "match_name": "Soldiers' Monument",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "African Burial Ground National Monument",
+    "lat": 40.714527,
+    "lon": -74.004463,
+    "file": "african_burial_ground_national_monument.stl",
+    "height_m": 8,
+    "radius_m": 40,
+    "match_name": "African Burial Ground National Monument",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Irish Hunger Memorial",
+    "lat": 40.715142,
+    "lon": -74.016543,
+    "file": "irish_hunger_memorial.stl",
+    "height_m": 8,
+    "radius_m": 47,
+    "match_name": "Irish Hunger Memorial",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Center for Brooklyn History",
+    "lat": 40.694791,
+    "lon": -73.992412,
+    "file": "center_for_brooklyn_history.stl",
+    "height_m": 28,
+    "radius_m": 40,
+    "match_name": "Center for Brooklyn History",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Capitale",
+    "lat": 40.718901,
+    "lon": -73.995235,
+    "file": "capitale.stl",
+    "height_m": 28,
+    "radius_m": 40,
+    "match_name": "Capitale",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "FDNY Ladder 8",
+    "lat": 40.719559,
+    "lon": -74.006618,
+    "file": "fdny_ladder_8.stl",
+    "height_m": 16,
+    "radius_m": 40,
+    "match_name": "FDNY Ladder 8",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Saint Paul's Chapel",
+    "lat": 40.711317,
+    "lon": -74.009199,
+    "file": "saint_paul_s_chapel.stl",
+    "height_m": 67,
+    "radius_m": 40,
+    "match_name": "Saint Paul's Chapel",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "New York Stock Exchange",
+    "lat": 40.707024,
+    "lon": -74.011205,
+    "file": "new_york_stock_exchange.stl",
+    "height_m": 60,
+    "radius_m": 47,
+    "match_name": "New York Stock Exchange",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Time Landscape",
+    "lat": 40.727231,
+    "lon": -73.999451,
+    "file": "time_landscape.stl",
+    "height_m": 11,
+    "radius_m": 40,
+    "match_name": "Time Landscape",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  },
+  {
+    "name": "Sherman Zwicker",
+    "lat": 40.720277,
+    "lon": -74.016036,
+    "file": "sherman_zwicker.stl",
+    "height_m": 31,
+    "radius_m": 40,
+    "match_name": "Sherman Zwicker",
+    "note": "simplified placeholder (gen_landmarks.py) \u2014 swap for a detailed STL if you find one"
+  }
+]

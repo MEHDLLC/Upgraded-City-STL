@@ -1,0 +1,15 @@
+osmnx>=2.0
+trimesh>=4.0
+shapely>=2.0
+numpy
+scipy
+pillow
+requests
+pyproj
+mapbox-earcut
+rtree
+matplotlib
+overturemaps
+pyarrow
+laspy
+lazrs

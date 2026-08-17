@@ -1,0 +1,3 @@
+.cache/
+*.stl.tmp
+__pycache__/

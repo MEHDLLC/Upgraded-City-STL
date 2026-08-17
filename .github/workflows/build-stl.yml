@@ -1,1 +1,118 @@
-hi
+name: Build city STL
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "Place name, ZIP code, or lat,lon (e.g. Seattle, WA / 10001 / 40.7484, -73.9857)"
+        required: true
+        default: "Seattle, WA"
+      x_km:
+        description: "Width in km"
+        required: true
+        default: "4"
+      y_km:
+        description: "Height in km"
+        required: true
+        default: "3"
+      width_mm:
+        description: "Total printed width in mm (all tiles side by side)"
+        required: true
+        default: "150"
+      tiles:
+        description: "Split into COLSxROWS tiles (1x1 = single piece)"
+        required: false
+        default: "1x1"
+      z_exag:
+        description: "Vertical exaggeration"
+        required: false
+        default: "2.0"
+      dem_zoom:
+        description: "Terrain detail (12–15)"
+        required: false
+        default: "13"
+      min_area:
+        description: "Skip buildings smaller than (m²)"
+        required: false
+        default: "20"
+      default_levels:
+        description: "Floors to assume when OSM has no height"
+        required: false
+        default: "2"
+      buildings:
+        description: "Footprint source"
+        type: choice
+        options: [auto, overture, osm]
+        default: auto
+      lidar:
+        description: "USGS 3DEP LiDAR heights (off / fill missing / override all + roof massing)"
+        type: choice
+        options: ["off", fill, override]
+        default: override
+      lidar_hero_mm:
+        description: "Buildings printed taller than this get LiDAR roof shapes (mm)"
+        required: false
+        default: "15"
+      no_buildings:
+        description: "Terrain only"
+        type: boolean
+        default: false
+      scout:
+        description: "Scout only: list landmarks that deserve their own STL (no build)"
+        type: boolean
+        default: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Cache LiDAR / data downloads
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: data-cache-${{ inputs.city }}-${{ inputs.x_km }}x${{ inputs.y_km }}-${{ inputs.lidar }}
+          restore-keys: |
+            data-cache-${{ inputs.city }}-
+            data-cache-
+
+      - name: Build STL
+        run: |
+          NAME=$(echo "${{ inputs.city }}" | tr -cs '[:alnum:]' '_' | sed 's/_$//')
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          EXTRA=""
+          if [ "${{ inputs.no_buildings }}" = "true" ]; then EXTRA="$EXTRA --no-buildings"; fi
+          if [ "${{ inputs.scout }}" = "true" ]; then EXTRA="$EXTRA --scout"; fi
+          python city_stl.py "${{ inputs.city }}" \
+            --x-km ${{ inputs.x_km }} \
+            --y-km ${{ inputs.y_km }} \
+            --width-mm ${{ inputs.width_mm }} \
+            --z-exag ${{ inputs.z_exag }} \
+            --dem-zoom ${{ inputs.dem_zoom }} \
+            --tiles ${{ inputs.tiles }} \
+            --min-area ${{ inputs.min_area }} \
+            --default-levels ${{ inputs.default_levels }} \
+            --buildings ${{ inputs.buildings }} \
+            --lidar ${{ inputs.lidar }} \
+            --lidar-hero-mm ${{ inputs.lidar_hero_mm }} \
+            $EXTRA \
+            -o "${NAME}.stl"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.NAME }}-${{ inputs.scout && 'scout' || 'stl' }}
+          path: |
+            *.stl
+            *.png
+            *_layout.txt
+            *_landmark_suggestions.*
+          retention-days: 30

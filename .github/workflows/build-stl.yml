@@ -76,14 +76,19 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Cache key (no commas/spaces allowed)
+        run: |
+          KEY=$(echo "${{ inputs.city }}" | tr -cs '[:alnum:]' '_' | sed 's/_$//')
+          echo "CACHE_KEY=$KEY" >> "$GITHUB_ENV"
+
       - name: Cache LiDAR / data downloads
         uses: actions/cache@v4
         with:
           path: .cache
-          key: data-cache-${{ inputs.city }}-${{ inputs.x_km }}x${{ inputs.y_km }}-${{ inputs.lidar }}
+          key: data-${{ env.CACHE_KEY }}-${{ inputs.x_km }}x${{ inputs.y_km }}-${{ inputs.lidar }}
           restore-keys: |
-            data-cache-${{ inputs.city }}-
-            data-cache-
+            data-${{ env.CACHE_KEY }}-
+            data-
 
       - name: Build STL
         run: |
